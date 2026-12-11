@@ -1,6 +1,6 @@
 export const cauceDefault={id:'cauce',kind:'page',sort_order:0,active:true,published:true,data:{
-title:'CAUCE GESTIÓN INTEGRAL',
-intro:'Gestión, control y trazabilidad de carteras de crédito, procesos de recuperación y cobranza en general.',
+title:'GESTIÓN INTEGRAL EN COBRANZAS',
+intro:'Estrategia, negociación y resultados.\nMás de US$ 1.200.000 en cartera gestionada.',
 description:'CAUCE Gestión Integral, fundada por Luis Miranda Chavarría, trabaja en alianza con BKO para resolver la cobranza de empresas del norte de Chile. CAUCE levanta y ordena la información de cada deuda (facturas, pagos, correspondencia y antecedentes del deudor) y la entrega lista para que el equipo jurídico de BKO evalúe la causa y conduzca el cobro.',
 quote:'Organizamos, analizamos y trazamos cada cartera desde el origen de la operación comercial hasta las distintas etapas de su recuperación, proporcionando al cliente información estructurada para conocer y controlar la evolución de sus cuentas por cobrar.',
 services:['Organización y análisis de carteras de crédito','Reconstrucción de operaciones comerciales','Conciliación de pagos y determinación de saldos','Seguimiento documental de recuperación','Preparación de expedientes para evaluación jurídica'],

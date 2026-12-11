@@ -40,3 +40,4 @@
 @media(max-width:600px){.clients-sort{justify-content:flex-start;flex-wrap:wrap}.clients-sector-stats dl{grid-template-columns:1fr}.clients-metrics>div{padding:18px}.clients-metrics strong{font-size:38px}}
 
 .client-logo.has-corners{padding-top:26px}.client-corner{position:absolute;top:7px;font-size:9.5px;line-height:1.2;font-weight:600;color:#071c2b;letter-spacing:.2px;white-space:nowrap}.client-corner-left{left:9px}.client-corner-right{right:9px;color:#9a5a1c;text-transform:uppercase;letter-spacing:.8px}
+.client-caption.has-tagline{flex-direction:column;gap:2px}.client-tagline{display:block;color:#6b7a82;font-size:9px;line-height:1.35;font-weight:400}
